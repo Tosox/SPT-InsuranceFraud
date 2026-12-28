@@ -1,6 +1,6 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
-using Tosox.InsuranceFraud;
+using Tosox.InsuranceFraud.Server;
 
 [assembly: AssemblyTitle(ModMetadata.ModName)]
 [assembly: AssemblyCompany(ModMetadata.ModSource)]

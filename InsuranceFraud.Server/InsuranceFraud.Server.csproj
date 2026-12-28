@@ -4,8 +4,8 @@
     <OutputType>Library</OutputType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>Tosox.InsuranceFraud</RootNamespace>
-    <AssemblyName>Tosox.InsuranceFraud</AssemblyName>
+    <RootNamespace>Tosox.InsuranceFraud.Server</RootNamespace>
+    <AssemblyName>Tosox.InsuranceFraud.Server</AssemblyName>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <Configurations>Debug;Release</Configurations>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>

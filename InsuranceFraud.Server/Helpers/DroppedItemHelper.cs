@@ -1,7 +1,7 @@
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;
 using System.Text.Json;
 
-namespace Tosox.InsuranceFraud.Helpers
+namespace Tosox.InsuranceFraud.Server.Helpers
 {
     internal static class DroppedItemHelper
     {

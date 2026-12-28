@@ -35,5 +35,5 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: SPT-InsuranceFraud
-        path: bin/${{ env.BUILD_CONFIGURATION }}/*
+        path: InsuranceFraud.Server/bin/${{ env.BUILD_CONFIGURATION }}/*
         retention-days: 1

@@ -5,9 +5,9 @@ using SPTarkov.Server.Core.Extensions;
 using SPTarkov.Server.Core.Models.Eft.Match;
 using SPTarkov.Server.Core.Services.InRaid;
 using System.Reflection;
-using Tosox.InsuranceFraud.Helpers;
+using Tosox.InsuranceFraud.Server.Helpers;
 
-namespace Tosox.InsuranceFraud.Patches
+namespace Tosox.InsuranceFraud.Server.Patches
 {
     [Injectable]
     public class LocationLifecycleServicePatch : AbstractPatch
