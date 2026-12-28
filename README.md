@@ -5,14 +5,18 @@
 
 ## 📜 Description
 
-Ditch it anywhere, Prapor knows where to look! **Insurance Fraud** for *Single Player Tarkov* makes sure that every insured item you drop during a raid is returned to you 100% of the time, regardless of the trader's insurance return rate.
+**Insurance Fraud** is a mod for *Single Player Tarkov* that makes sure every insured item you drop during a raid is returned to you, regardless of the trader's insurance return rate.
 
-Insured gear that is still on your body when you die is handled by the regular insurance rolls. Only insured items that were no longer on you when the raid ended are guaranteed to come back, including their attachments.
+## ✨ Features
+
+* Insured items that are no longer on you when the raid ends always come back, including their attachments
+* Insured gear still on your body when you die is handled by the regular insurance rolls
+* If a bot picks up your dropped gear and is still alive when your raid ends, it won't come back
 
 ## 📁 Installation
 
 * Download the latest release
-* Copy the `SPT_Runtime` folder into your SPT installation
+* Copy the `SPT_Runtime` folder into your SPT folder
 * Start the game
 
 ## 📝 Changelog
@@ -30,4 +34,4 @@ You can check out the latest changes in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## 📄 License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.

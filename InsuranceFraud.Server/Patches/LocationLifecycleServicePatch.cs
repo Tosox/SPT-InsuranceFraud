@@ -23,9 +23,7 @@ namespace Tosox.InsuranceFraud.Server.Patches
             // Without the post-raid inventory we can't tell what was dropped, so leave insurance untouched
             var inventory = request.Results?.Profile?.Inventory;
             if (request.LostInsuredItems == null || inventory?.Items == null || inventory.Equipment == null)
-            {
                 return true;
-            }
 
             // Everything still equipped when the raid ended
             var equippedItemIds = inventory.Items

@@ -11,18 +11,13 @@ namespace Tosox.InsuranceFraud.Server.Helpers
 
         public static void MarkDropped(Item item)
         {
-            if (item.ExtensionData != null)
-            {
-                item.ExtensionData[DroppedKey] = true;
-            }
+            item.ExtensionData?[DroppedKey] = true;
         }
 
         public static bool IsDropped(Item? item)
         {
             if (item?.ExtensionData == null || !item.ExtensionData.TryGetValue(DroppedKey, out var value))
-            {
                 return false;
-            }
 
             // In-memory the flag is a bool, after a profile reload it's a JsonElement
             return value is true or JsonElement { ValueKind: JsonValueKind.True };
