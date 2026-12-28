@@ -4,9 +4,9 @@ using SPTarkov.Reflection.Patching;
 using SPTarkov.Server.Core.Controllers;
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;
 using System.Reflection;
-using Tosox.InsuranceFraud.Helpers;
+using Tosox.InsuranceFraud.Server.Helpers;
 
-namespace Tosox.InsuranceFraud.Patches
+namespace Tosox.InsuranceFraud.Server.Patches
 {
     [Injectable]
     public class RollForDeletePatch : AbstractPatch
